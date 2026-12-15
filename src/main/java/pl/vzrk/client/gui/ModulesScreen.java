@@ -191,7 +191,7 @@ public class ModulesScreen extends Screen {
             int y = baseY + Math.round((1.0F - entrance) * 13.0F);
             if (y + CARD_H < listTop || y > listBottom) continue;
             int fill = Ui.withAlpha(0xD80A0C0D, entrance);
-            int border = Ui.withAlpha(0x302FFFFFF, entrance);
+            int border = Ui.withAlpha(0x302F3331, entrance);
             if (current > 0.01F) {
                 fill = Ui.withAlpha(0xE21A211E, entrance);
                 border = Ui.withAlpha(0x6635E58B, current * entrance);
