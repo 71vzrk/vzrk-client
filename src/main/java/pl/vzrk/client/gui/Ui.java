@@ -10,7 +10,7 @@ import pl.vzrk.client.Config;
 public final class Ui {
     public static final int GREEN = 0xFF35E58B;
     public static final int GREEN_DIM = 0x6635E58B;
-    public static final int BORDER = 0x302FFFFFF;
+    public static final int BORDER = 0x302F3331;
     public static final int PANEL = 0xB90A0C0D;
 
     private Ui() {}
